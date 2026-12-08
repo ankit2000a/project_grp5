@@ -1,0 +1,21 @@
+﻿doi,g3_paper_id,g8_paper_id,field,g3_value,g8_value,final_value,reason
+10.1038/s41598-025-31023-z,12,14,n_events,113,NR,NR,"3-class target, no single positive class (G3 used the 113 'unsatisfactory' students)"
+10.1038/s41598-025-31023-z,12,14,prevalence,0.123,NR,NR,same reason; minority class is 12.3% but not an event rate
+10.1038/s41598-025-31023-z,12,14,gap_metric,AUC,accuracy,AUC,"text ranks models by (micro-)AUC: RF 0.87, ensemble/kNN/LR 0.86; G8 had used accuracy 0.7143 vs 0.7013"
+10.1038/s41598-025-31023-z,12,14,winner_score,0.87,0.7143,0.87,follows the gap_metric change: RF AUC 0.87 (G8 had accuracy 0.7143)
+10.1038/s41598-025-31023-z,12,14,runner_up_score,0.86,0.7013,0.86,follows the gap_metric change: ensemble/kNN/LR AUC 0.86 (G8 had accuracy 0.7013)
+10.1038/s41598-025-31023-z,12,14,protocol,holdout,kfold,holdout,75/25 stratified split with 5-fold CV for tuning only = holdout (G8 had kfold 5)
+10.1038/s41598-025-31023-z,12,14,protocol_k,0.25,5,0.25,test fraction 0.25 (G8 had k=5)
+10.3389/fmed.2024.1407354,24,37,n_events,4434,866,4434,"primary outcome is AKD (abstract and Methods), 4,434 of 22,005; G8 had coded mortality (866)"
+10.3389/fmed.2024.1407354,24,37,prevalence,0.201,0.039,0.201,"4,434 / 22,005 = 0.201"
+10.3389/fmed.2024.1407354,24,37,winner,Light Gradient Boosting Machine (LightGBM),LightGBM,LightGBM,"same model, naming only (LGBM = LightGBM)"
+10.3389/fmed.2024.1407354,24,37,winner_score,0.781,0.927,0.781,AKD test-set AUC of LGBM = 0.781
+10.3389/fmed.2024.1407354,24,37,runner_up_score,0.753,NR,0.753,AKD test-set runner-up MLP 0.753; G8 had no same-endpoint runner-up (NR)
+10.3389/fmed.2024.1407354,24,37,protocol_k,0.2,NR,0.2,80/20 split gives test fraction 0.2 (G8 NR)
+10.3389/fmed.2024.1407354,24,37,ci_individual,N,Y,Y,per-model table gives 95% CIs
+10.1186/s12889-025-22419-7,40,46,n_events,590,NR,590,"590 pre-diabetes cases in the 8,277-person cohort (before ROSE); G8 had NR"
+10.1186/s12889-025-22419-7,40,46,winner_score,0.93,0.939,0.93,"use the DeLong table (XGB 0.930, 95% CI 0.915-0.953), which also carries the runner-up, CIs and the test; G8 used fold-mean test AUC 0.939"
+10.1186/s12889-025-22419-7,40,46,runner_up_score,0.907,0.91,0.907,RF 0.907 (0.888-0.929) from the same table; G8 had 0.910
+10.1186/s12889-025-22419-7,40,46,protocol,other,kfold,kfold,"5-fold ROSE split with test folds, not 'other' (G3) and not a holdout"
+10.1186/s12889-025-22419-7,40,46,protocol_k,NR,5,5,k = 5 (G3 NR)
+10.1186/s12889-025-22419-7,40,46,ci_individual,Y,N,Y,DeLong table gives 95% CIs

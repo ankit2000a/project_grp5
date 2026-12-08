@@ -1,0 +1,7 @@
+﻿merged_paper_id,source_group,g3_paper_id,g8_paper_id,field,from,to,why
+13,G3,13,,gap_metric,Accuracy,accuracy,case normalised
+15,G3,15,,gap_metric,AUC (training set),other,scores reported on the training set (resubstitution) - not usable
+42,G3,42,,gap_metric,ROC-AUC,AUC,normalised to AUC
+43,G3,43,,gap_metric,AUROC,AUC,normalised to AUC
+46,G3,46,,gap_metric,AUROC,AUC,normalised to AUC
+48,G3,48,,gap_metric,C-statistic,AUC,normalised to AUC
